@@ -4,6 +4,9 @@ import json
 import sys
 from pathlib import Path
 
+import matplotlib
+
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -154,7 +157,9 @@ def create_requirements_traceability() -> None:
 | B1 | Data Storytelling | `deliverables/` | Slide outline, script | Đã triển khai |
 | B3 | Vấn đáp cá nhân | `docs/QA.md` | Câu hỏi và trả lời | Đã triển khai |
 """
-    (ROOT / "docs" / "REQUIREMENTS_TRACEABILITY.md").write_text(content, encoding="utf-8")
+    docs_dir = ROOT / "docs"
+    docs_dir.mkdir(parents=True, exist_ok=True)
+    (docs_dir / "REQUIREMENTS_TRACEABILITY.md").write_text(content, encoding="utf-8")
 
 
 def create_docs(test_clean: pd.DataFrame, train_clean: pd.DataFrame, kpis: dict, best_result: dict, service_matrix: pd.DataFrame) -> None:

@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+from matplotlib import font_manager
 from docx import Document
 from docx.enum.section import WD_SECTION
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -275,8 +276,13 @@ def build_pptx(kpis, service, pareto, priority, metrics, cv, shap, best_name, be
 
 def build_summary_pdf(kpis, service, pareto, priority, metrics, cv, shap, best_name, best, groups):
     path = DELIVERABLES / "THTQH_CK1T_NhomXX_TomTat.pdf"
-    pdfmetrics.registerFont(TTFont("NotoSans", "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"))
-    pdfmetrics.registerFont(TTFont("NotoSans-Bold", "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"))
+    regular_font = font_manager.findfont("DejaVu Sans", fallback_to_default=True)
+    bold_font = font_manager.findfont(
+        font_manager.FontProperties(family="DejaVu Sans", weight="bold"),
+        fallback_to_default=True,
+    )
+    pdfmetrics.registerFont(TTFont("NotoSans", regular_font))
+    pdfmetrics.registerFont(TTFont("NotoSans-Bold", bold_font))
     styles = getSampleStyleSheet()
     styles.add(ParagraphStyle(name="BodyVN", parent=styles["BodyText"], fontName="NotoSans", fontSize=9.5, leading=13, spaceAfter=5))
     styles.add(ParagraphStyle(name="TitleVN", parent=styles["Title"], fontName="NotoSans-Bold", fontSize=18, leading=22, textColor=colors.HexColor("#263238"), alignment=TA_CENTER, spaceAfter=12))

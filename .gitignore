@@ -13,6 +13,8 @@ env/
 
 # Notebook-generated local state
 .ipynb_checkpoints/
+.jupyter_runtime/
+outputs/backup_before_rerun/
 
 # OS/editor files
 .DS_Store
