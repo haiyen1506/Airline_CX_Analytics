@@ -38,7 +38,7 @@ Each analysis notebook now contains executable plotting code and writes its own 
 - `06_SHAP_Explainability.ipynb`: global SHAP importance and beeswarm display.
 - `07_Decision_Support.ipynb`: Pareto contribution and service-priority matrix.
 
-The final execution found no notebook cell errors and generated nine `notebook_*.png` files.
+The final execution found no notebook cell errors, rendered image outputs instead of text-only `<Figure ...>` representations, and generated nine `notebook_*.png` files.
 
 ## Pipeline result
 
