@@ -26,6 +26,20 @@
 | Python compile/import checks | PASS |
 | Streamlit health check | PASS: HTTP 200 |
 
+## Notebook chart cells
+
+Each analysis notebook now contains executable plotting code and writes its own result to `outputs/figures/`:
+
+- `01_Data_Quality.ipynb`: missing-rate chart.
+- `02_Descriptive_Analytics.ipynb`: satisfaction overview and service ranking.
+- `03_Diagnostic_Analytics.ipynb`: travel type, delay group and service-gap charts.
+- `04_Statistical_Analysis.ipynb`: Cramer's V chart.
+- `05_Machine_Learning.ipynb`: cross-validation model comparison.
+- `06_SHAP_Explainability.ipynb`: global SHAP importance and beeswarm display.
+- `07_Decision_Support.ipynb`: Pareto contribution and service-priority matrix.
+
+The final execution found no notebook cell errors and generated nine `notebook_*.png` files.
+
 ## Pipeline result
 
 - Dataset used: `test.csv`, 25,976 passengers.
