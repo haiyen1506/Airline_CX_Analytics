@@ -1,0 +1,7 @@
+Class,Type of Travel,passenger_count,satisfied_count,neutral_or_dissatisfied_count,contribution_rate_pct,cumulative_contribution_pct
+Eco,Personal Travel,6517,664,5853,40.16331572085363,40.16331572085363
+Eco,Business travel,5047,1578,3469,23.804295615178756,63.96761133603239
+Business,Business travel,11979,8637,3342,22.93282097028752,86.90043230631991
+Eco Plus,Personal Travel,905,80,825,5.6611541892541,92.56158649557402
+Eco Plus,Business travel,1012,395,617,4.233857133054278,96.79544362862829
+Business,Personal Travel,516,49,467,3.204556371371715,100.0

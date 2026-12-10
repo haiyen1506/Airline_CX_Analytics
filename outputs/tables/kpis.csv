@@ -1,0 +1,9 @@
+KPI,Value
+total_passengers,25976.0
+satisfied_count,11403.0
+satisfaction_rate_pct,43.89821373575608
+neutral_or_dissatisfied_count,14573.0
+neutral_or_dissatisfied_rate_pct,56.10178626424391
+arrival_delay_over_15_rate_pct,22.87490827636813
+average_service_score,3.2813538009580987
+low_rating_rate_pct,29.463754165947996

@@ -1,0 +1,83 @@
+feature,mean_abs_shap
+Inflight wifi service,1.6336210678199805
+Type of Travel_Business travel,1.5410671017313815
+Online boarding,1.1081782329993572
+Passenger Segment_Business | Business travel,0.6778136724707173
+Customer Type_Loyal Customer,0.674502212078248
+Checkin service,0.2995387606568853
+Inflight service,0.2732856849646305
+Seat comfort,0.24611725860356132
+Baggage handling,0.23607972036649225
+Inflight entertainment,0.21442027799587554
+Type of Travel_Personal Travel,0.20300971956048458
+On-board service,0.19022105418478738
+Age,0.16182755633064072
+Cleanliness,0.15816036078707393
+Customer Type_disloyal Customer,0.15177297447651744
+Arrival Delay in Minutes,0.14907197232980468
+Leg room service,0.1488997494211291
+Gate location,0.14050520265981964
+Inflight wifi service - Low Rating,0.11550526591945956
+Ease of Online booking,0.09909161137099363
+Departure Delay in Minutes,0.07996340699604117
+Flight Distance,0.07516118202680028
+Departure/Arrival time convenient,0.06920985034731311
+Inflight wifi service - Valid Rating,0.05906234286159908
+Class_Business,0.04278881326611217
+Passenger Segment_Eco Plus | Personal Travel,0.03192012520457113
+Checkin service - Low Rating,0.023160745897363923
+Inflight service - Low Rating,0.022823600532670147
+Food and drink,0.01885450725637295
+Departure Delay Group_16–30 phút,0.01735487157630773
+Gate location - Low Rating,0.015001777028537434
+Arrival Delay Group_31–60 phút,0.014143697408324184
+Ease of Online booking - Low Rating,0.010326090700439938
+Class_Eco,0.010191357577378728
+Departure/Arrival time convenient - Low Rating,0.00970099308748791
+Online boarding - Low Rating,0.008791054559285895
+Passenger Segment_Eco | Personal Travel,0.008691825206448022
+Gender_Female,0.007885790863237261
+Baggage handling - Low Rating,0.007662925004869842
+Age Group_31–45,0.007384362555597888
+Cleanliness - Low Rating,0.007358296457089189
+Passenger Segment_Eco | Business travel,0.006987078226407825
+Leg room service - Low Rating,0.0069300863287218425
+Age Group_46–60,0.006650186026981381
+Arrival Delay Group_1–15 phút,0.006246441489526921
+Distance Group_1.001–2.000 km,0.006188310592670764
+Inflight entertainment - Low Rating,0.005368039563649968
+Distance Group_2.001–3.000 km,0.005344635971405237
+Departure Delay Group_31–60 phút,0.005070899696349563
+On-board service - Low Rating,0.0050536434743373455
+Departure Delay Group_1–15 phút,0.0047020616533383075
+Seat comfort - Low Rating,0.004341302244260106
+Arrival Delay Group_0 phút,0.004056149923839829
+Distance Group_501–1.000 km,0.0038916453452837985
+Passenger Segment_Eco Plus | Business travel,0.00341832213297238
+Gender_Male,0.0033145043045955842
+Passenger Segment_Business | Personal Travel,0.003113206192201358
+Ease of Online booking - Valid Rating,0.0030406163723652254
+Distance Group_≤500 km,0.0028747310908289374
+Age Group_≤18,0.002804017489502917
+Age Group_19–30,0.0027420412175881274
+Arrival Delay Group_16–30 phút,0.0026844597098626016
+Class_Eco Plus,0.002440845188402781
+Departure Delay Group_0 phút,0.0019558002490081
+Age Group_>60,0.0014620145652149857
+Departure/Arrival time convenient - Valid Rating,0.0014062529295778734
+Food and drink - Low Rating,0.0009524107575665655
+Arrival Delay Group_>60 phút,0.000862076970968241
+Distance Group_>3.000 km,0.0005629090738192987
+Baggage handling - Valid Rating,0.0
+Inflight service - Valid Rating,0.0
+Cleanliness - Valid Rating,0.0
+Seat comfort - Valid Rating,0.0
+Inflight entertainment - Valid Rating,0.0
+Online boarding - Valid Rating,0.0
+Food and drink - Valid Rating,0.0
+Gate location - Valid Rating,0.0
+Checkin service - Valid Rating,0.0
+Leg room service - Valid Rating,0.0
+On-board service - Valid Rating,0.0
+Departure Delay Group_>60 phút,0.0
+Arrival Delay Group_Thiếu dữ liệu,0.0

@@ -1,0 +1,51 @@
+dataset,column,dtype,rows,missing_count,missing_rate_pct,unique_count
+train,Unnamed: 0,int64,103904,0,0.0,103904
+train,id,int64,103904,0,0.0,103904
+train,Gender,str,103904,0,0.0,2
+train,Customer Type,str,103904,0,0.0,2
+train,Age,int64,103904,0,0.0,75
+train,Type of Travel,str,103904,0,0.0,2
+train,Class,str,103904,0,0.0,3
+train,Flight Distance,int64,103904,0,0.0,3802
+train,Inflight wifi service,int64,103904,0,0.0,6
+train,Departure/Arrival time convenient,int64,103904,0,0.0,6
+train,Ease of Online booking,int64,103904,0,0.0,6
+train,Gate location,int64,103904,0,0.0,6
+train,Food and drink,int64,103904,0,0.0,6
+train,Online boarding,int64,103904,0,0.0,6
+train,Seat comfort,int64,103904,0,0.0,6
+train,Inflight entertainment,int64,103904,0,0.0,6
+train,On-board service,int64,103904,0,0.0,6
+train,Leg room service,int64,103904,0,0.0,6
+train,Baggage handling,int64,103904,0,0.0,5
+train,Checkin service,int64,103904,0,0.0,6
+train,Inflight service,int64,103904,0,0.0,6
+train,Cleanliness,int64,103904,0,0.0,6
+train,Departure Delay in Minutes,int64,103904,0,0.0,446
+train,Arrival Delay in Minutes,float64,103904,310,0.29835232522328303,456
+train,satisfaction,str,103904,0,0.0,2
+test,Unnamed: 0,int64,25976,0,0.0,25976
+test,id,int64,25976,0,0.0,25976
+test,Gender,str,25976,0,0.0,2
+test,Customer Type,str,25976,0,0.0,2
+test,Age,int64,25976,0,0.0,75
+test,Type of Travel,str,25976,0,0.0,2
+test,Class,str,25976,0,0.0,3
+test,Flight Distance,int64,25976,0,0.0,3281
+test,Inflight wifi service,int64,25976,0,0.0,6
+test,Departure/Arrival time convenient,int64,25976,0,0.0,6
+test,Ease of Online booking,int64,25976,0,0.0,6
+test,Gate location,int64,25976,0,0.0,5
+test,Food and drink,int64,25976,0,0.0,6
+test,Online boarding,int64,25976,0,0.0,6
+test,Seat comfort,int64,25976,0,0.0,5
+test,Inflight entertainment,int64,25976,0,0.0,6
+test,On-board service,int64,25976,0,0.0,6
+test,Leg room service,int64,25976,0,0.0,6
+test,Baggage handling,int64,25976,0,0.0,5
+test,Checkin service,int64,25976,0,0.0,5
+test,Inflight service,int64,25976,0,0.0,6
+test,Cleanliness,int64,25976,0,0.0,6
+test,Departure Delay in Minutes,int64,25976,0,0.0,313
+test,Arrival Delay in Minutes,float64,25976,83,0.31952571604558055,321
+test,satisfaction,str,25976,0,0.0,2
